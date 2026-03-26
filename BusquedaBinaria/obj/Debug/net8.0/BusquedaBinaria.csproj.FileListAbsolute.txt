@@ -1,0 +1,14 @@
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\bin\Debug\net8.0\BusquedaBinaria.exe
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\bin\Debug\net8.0\BusquedaBinaria.deps.json
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\bin\Debug\net8.0\BusquedaBinaria.runtimeconfig.json
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\bin\Debug\net8.0\BusquedaBinaria.dll
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\bin\Debug\net8.0\BusquedaBinaria.pdb
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\BusquedaBinaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\BusquedaBinaria.AssemblyInfoInputs.cache
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\BusquedaBinaria.AssemblyInfo.cs
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\BusquedaBinaria.csproj.CoreCompileInputs.cache
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\BusquedaBinaria.dll
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\refint\BusquedaBinaria.dll
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\BusquedaBinaria.pdb
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\BusquedaBinaria.genruntimeconfig.cache
+C:\Users\wordy\Desktop\Cuatrimestre actual\ALGORITMOS Y ESTRUCTURA DE DATOS II\BusquedaBinaria\BusquedaBinaria\obj\Debug\net8.0\ref\BusquedaBinaria.dll
